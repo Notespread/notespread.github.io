@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Notespread: a handwriting notebook for iPhone Duo</title>
+<meta name="description" content="Notespread is a handwriting notebook for iPhone Duo. Write with Apple Pencil on day, week, month and plain pages. Coming to the App Store.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c8ee4c">
+<meta property="og:title" content="Notespread">
+<meta property="og:description" content="A handwriting notebook for iPhone Duo.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css"></head><body>
+
+<div class="band hero"><div class="in">
+<header>
+ <a class="name" href="#top" id="top"><img src="icon.png" alt="" width="36" height="36">Notespread</a>
+ <nav aria-label="Main"><a href="#pages">Pages</a><a href="#pens" class="opt">Pens</a><a href="#privacy" class="opt">Privacy</a><a href="#questions">Questions</a></nav>
+</header>
+<main class="first">
+ <div>
+  <h1>A handwriting notebook that folds with your iPhone Duo</h1>
+  <p class="lead">Write with Apple Pencil on planner pages and plain paper. The notebook changes as you fold the phone: a cover, a page with a pen tray, or two facing pages.</p>
+  <p class="soon">Coming to the App Store</p>
+ </div>
+ <div>
+  <div class="stage"><div class="duo" id="duo" role="img" aria-label="Notespread on a folding iPhone Duo">
+   <div class="side right"><div class="face in-face"><div class="scr"><i class="o"></i><i class="h"></i></div></div></div>
+   <div class="side left"><div class="face in-face"><div class="scr"><i class="o"></i><i class="h"></i><i class="shade"></i></div></div><div class="face back"><div class="scr"><i class="c"></i></div></div></div>
+  </div><div class="floor" id="floor"></div></div>
+  <div class="ctl">
+   <input type="range" id="fold" min="0" max="100" value="100" aria-label="Fold the phone">
+   <div class="pos" id="pos"><button type="button" data-v="0">Closed</button><button type="button" data-v="50">Half folded</button><button type="button" data-v="100" aria-pressed="true">Open</button></div>
+   <p class="say" id="say">Two facing pages, with the fold as the spine.</p>
+  </div>
+ </div>
+</main>
+</div></div>
+
+<section class="band" id="pages"><div class="in">
+ <div class="pagetop">
+  <div><h2>A planner and a notebook in one</h2><p class="lead">Each time you add a page, you choose what kind it is. Dated pages file themselves under the right month.</p></div>
+  <div class="seg" id="seg"><button type="button" data-p="month" aria-pressed="true">Month</button><button type="button" data-p="week">Week</button><button type="button" data-p="open">Day</button></div>
+ </div>
+ <div class="flat"><img id="big" src="month.webp" width="1200" height="844" alt="A September month spread across both pages, with month tabs down the right edge"></div>
+ <ul class="kinds" id="kinds"></ul>
+ <div class="three">
+  <div><h3>Month tabs</h3><p>Tap a tab on the edge of the page to go to that month. The Notes tab at the back holds everything without a date.</p></div>
+  <div><h3>Several notebooks</h3><p>Keep separate notebooks, each with its own name and one of seven cover colors.</p></div>
+  <div><h3>Recently deleted</h3><p>A deleted page waits 30 days with its ink, and one tap puts it back.</p></div>
+ </div>
+</div></section>
+
+<section class="band pens" id="pens"><div class="in">
+ <img src="tray.webp" width="844" height="598" alt="The leather pen tray with a fountain pen, ballpoint, highlighter and pencil, five ink colors and three line widths">
+ <div><h2>Half folded, your pens get their own side</h2>
+ <dl>
+  <div><dt>Four pens</dt><dd>Fountain pen, ballpoint, highlighter and pencil. The fountain pen and pencil thin out as you write faster.</dd></div>
+  <div><dt>Five inks, three widths</dt><dd>Four ready-made sets, for notes, markup, highlighting and sketching, switch everything in one tap.</dd></div>
+  <div><dt>Pencil or finger</dt><dd>Once you use a Pencil, fingers only scroll and zoom, so a resting hand leaves no marks. The hand button turns finger writing back on.</dd></div>
+ </dl></div>
+</div></section>
+
+<section class="band keep" id="privacy"><div class="in">
+ <div><h2>Your notes stay on your phone</h2><p class="lead">Notespread has no account of its own, and writing doesn’t need a connection. Read the <a href="privacy">privacy policy</a>.</p></div>
+ <dl>
+  <div><dt>Your own copies</dt><dd>Save a backup file wherever you like, restore from it later, or share a page or a whole notebook as a PDF.</dd></div>
+  <div><dt>Nothing sent anywhere</dt><dd>The app doesn’t send your pages to us or to anyone else, and it has no ads or tracking.</dd></div>
+  <div><dt>Saved one stroke at a time</dt><dd>Each line is stored as you finish it, so there is no save button.</dd></div>
+ </dl>
+</div></section>
+
+<section class="band ask" id="questions"><div class="in">
+ <h2>Questions</h2>
+ <div>
+  <details open><summary>When can I get it?</summary><p>Notespread is being finished now. It will be on the App Store, and this page will link to it.</p></details>
+  <details><summary>What does it cost?</summary><p>It’s free to try for 10 days, then one purchase to keep writing. There is no subscription, and nothing is charged automatically when the trial ends. If you don’t buy it, you can still read, share and back up what you wrote.</p></details>
+  <details><summary>What do I need?</summary><p>Notespread is designed for iPhone Duo. To write with an Apple Pencil you need iOS 27.2 or later and an Apple Pencil (USB-C). You can also write with your finger.</p></details>
+  <details><summary>Will my notes appear on my other devices?</summary><p>No. Your notes stay on the phone you wrote them on.</p></details>
+ </div>
+</div></section>
+
+
+<footer><div class="in">
+ <div class="end"><img src="icon.webp" width="132" height="132" alt="Notespread app icon: an open white notebook on lime green"><div><h2>Notespread</h2><p>A handwriting notebook for iPhone Duo. Free to try for 10 days, then one purchase.</p></div></div>
+ <nav class="foot" aria-label="Footer"><a href="#pages">Pages</a><a href="#pens">Pens</a><a href="#questions">Questions</a><a href="support">Support</a><a href="privacy">Privacy policy</a></nav>
+ <p class="legal">Screens shown are from the iPhone Duo simulator. iPhone, iPhone Duo, Apple Pencil and App Store are trademarks of Apple Inc. Notespread is not made or endorsed by Apple.</p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),duo=$('duo'),fold=$('fold'),pos=[...$('pos').children];
+const words=['The cover. Tap it to write on your page without opening the phone.','Your page on one side, your pens on the other.','Two facing pages, with the fold as the spine.'];
+const HALF=68;let near=2,run=0;
+const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
+function draw(v){
+  // v: 0 closed, 50 half folded, 100 open flat. f: how far the left half has turned, in degrees.
+  const f=v<50?180-(180-HALF)*v/50:HALF*(100-v)/50;
+  const r=f<=HALF?f/2:HALF/2*(180-f)/(180-HALF),s=duo.style;
+  s.setProperty('--l',(f-r)+'deg');s.setProperty('--r',-r+'deg');
+  s.setProperty('--x',-25*clamp((f-HALF)/(180-HALF),0,1)+'%');
+  s.setProperty('--half',clamp((v-2)/8,0,1)*clamp((86-v)/16,0,1));
+  s.setProperty('--dark',Math.sin(f*Math.PI/180));
+  $('floor').style.setProperty('--w',(v<50?48+v*.6:78+(v-50)*.28)+'%');
+  const n=v<25?0:v<78?1:2;
+  if(n!==near){near=n;$('say').textContent=words[n]}
+  pos.forEach((b,i)=>b.setAttribute('aria-pressed',i===n));
+  fold.setAttribute('aria-valuetext',pos[n].textContent);
+}
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(to,ms){
+  cancelAnimationFrame(run);const from=+fold.value,t0=performance.now();
+  if(still){fold.value=to;draw(to);return}
+  const step=t=>{const p=clamp((t-t0)/ms,0,1),e=p<.5?4*p**3:1-((2-2*p)**3)/2,v=from+(to-from)*e;fold.value=v;draw(v);if(p<1)run=requestAnimationFrame(step)};
+  run=requestAnimationFrame(step);
+}
+fold.step='any';
+fold.addEventListener('input',()=>{cancelAnimationFrame(run);draw(+fold.value)});
+fold.addEventListener('keydown',e=>{const d={ArrowLeft:-10,ArrowDown:-10,ArrowRight:10,ArrowUp:10}[e.key];if(d){e.preventDefault();go(clamp(+fold.value+d,0,100),150)}});
+pos.forEach(b=>b.addEventListener('click',()=>go(+b.dataset.v,900)));
+draw(100);
+if(!still&&!location.hash){fold.value=0;draw(0);setTimeout(()=>{if(+fold.value===0)go(100,2200)},900)}
+
+const alts={month:'A September month spread across both pages, with month tabs down the right edge',week:'A week spread across both pages, with to-do boxes beside each day',open:'A day page with handwriting on the left and a grid page on the right'};
+const seg=[...$('seg').children];
+seg.forEach(b=>b.addEventListener('click',()=>{seg.forEach(x=>x.setAttribute('aria-pressed',x===b));$('big').src=b.dataset.p+'.webp';$('big').alt=alts[b.dataset.p]}));
+
+const line=(x1,y1,x2,y2,w=.8,c='#cdbd9c')=>`<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${c}" stroke-width="${w}"/>`;
+const rows=(a,b,s,x=8,X=72)=>{let o='';for(let y=a;y<=b;y+=s)o+=line(x,y,X,y);return o};
+const cols=(a,b,s,y,Y)=>{let o='';for(let x=a;x<=b;x+=s)o+=line(x,y,x,Y);return o};
+let dots='';for(let y=12;y<104;y+=8)for(let x=12;x<72;x+=8)dots+=`<circle cx="${x}" cy="${y}" r=".9" fill="#b5a37e"/>`;
+const kinds=[
+ ['Month',`<path d="M8 14h34" stroke="#d6c294" stroke-width="7"/>`+rows(28,98,14)+cols(8,72,12.8,28,98)],
+ ['Week',line(8,12,40,12,3,'#6b4127')+rows(22,100,6)+line(40,22,40,100,.8)+rows(22,100,26).replaceAll('#cdbd9c','#6b4127')],
+ ['Day','<path d="M38 8h34v11H38z" fill="#6b4127"/>'+rows(30,100,7)+line(8,79,72,79,1.6,'#6b4127')],
+ ['Notes',rows(20,100,8)+'<path d="M76 40h4v22h-4z" fill="#4c3a2c"/>'],
+ ['Lined',rows(16,100,8)],
+ ['Grid',rows(8,104,8)+cols(8,72,8,8,104)],
+ ['Dots',dots],
+ ['Blank','']];
+$('kinds').innerHTML=kinds.map(([n,s])=>`<li><svg viewBox="0 0 80 112" fill="none" aria-hidden="true">${s}</svg><span>${n}</span></li>`).join('');
+}
+</script>
+</body></html>
