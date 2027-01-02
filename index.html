@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Notespread: a handwriting notebook for iPhone Duo</title>
-<meta name="description" content="Notespread is a handwriting notebook for iPhone Duo. Write with Apple Pencil on day, week, month and plain pages. Coming to the App Store.">
+<meta name="description" content="Notespread is a handwriting notebook for iPhone Duo. Write with Apple Pencil or type on day, week, month and plain pages, or keep a journal. Coming to the App Store.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#c8ee4c">
 <meta property="og:title" content="Notespread">
@@ -18,7 +18,7 @@
 <main class="first">
  <div>
   <h1>A handwriting notebook that folds with your iPhone Duo</h1>
-  <p class="lead">Write with Apple Pencil on planner pages and plain paper. The notebook changes as you fold the phone: a cover, a page with a pen tray, or two facing pages.</p>
+  <p class="lead">Write with Apple Pencil or type, on planner pages and plain paper. The notebook changes as you fold the phone: a small pad, a page with a pen tray, or two facing pages.</p>
   <p class="soon">Coming to the App Store</p>
  </div>
  <div>
@@ -38,9 +38,9 @@
 <section class="band" id="pages"><div class="in">
  <div class="pagetop">
   <div><h2>A planner and a notebook in one</h2><p class="lead">Each time you add a page, you choose what kind it is. Dated pages file themselves under the right month.</p></div>
-  <div class="seg" id="seg"><button type="button" data-p="month" aria-pressed="true">Month</button><button type="button" data-p="week">Week</button><button type="button" data-p="open">Day</button></div>
+  <div class="seg" id="seg"><button type="button" data-p="month" aria-pressed="true">Month</button><button type="button" data-p="week">Week</button><button type="button" data-p="open">Plain</button></div>
  </div>
- <div class="flat"><img id="big" src="month.webp" width="1200" height="844" alt="A September month spread across both pages, with month tabs down the right edge"></div>
+ <div class="flat"><img id="big" src="month.webp" width="1200" height="844" alt="A February month page with handwritten plans, and the list of page kinds open beside it"></div>
  <ul class="kinds" id="kinds"></ul>
  <div class="three">
   <div><h3>Month tabs</h3><p>Tap a tab on the edge of the page to go to that month. The Notes tab at the back holds everything without a date.</p></div>
@@ -49,8 +49,16 @@
  </div>
 </div></section>
 
+<section class="band both" id="typing"><div class="in">
+ <h2>Type a page, or keep a journal</h2>
+ <div class="duet">
+  <div><div class="flat"><img src="typing.webp" width="1200" height="844" alt="Two recipe pages with typed ingredients and steps, and handwritten notes beside them"></div><h3>Typing and ink on one page</h3><p>Tap the T, tap the page and type. Your words sit on the printed lines, in three sizes and five colors, and you can still write beside them by hand.</p></div>
+  <div><div class="flat"><img src="journal.webp" width="1200" height="844" alt="A journal open to two dated pages, December 27 and December 28, with typed and handwritten entries"></div><h3>A journal that opens to today</h3><p>Each new day gets its own page with the date at the top. Skip a day and nothing is left blank, and you can go back and fill it in later.</p></div>
+ </div>
+</div></section>
+
 <section class="band pens" id="pens"><div class="in">
- <img src="tray.webp" width="844" height="598" alt="The leather pen tray with a fountain pen, ballpoint, highlighter and pencil, five ink colors and three line widths">
+ <img src="tray.webp" width="1200" height="850" alt="The leather pen tray with a fountain pen, ballpoint, highlighter and pencil, five ink colors and three line widths">
  <div><h2>Half folded, your pens get their own side</h2>
  <dl>
   <div><dt>Four pens</dt><dd>Fountain pen, ballpoint, highlighter and pencil. The fountain pen and pencil thin out as you write faster.</dd></div>
@@ -64,6 +72,7 @@
  <dl>
   <div><dt>Your own copies</dt><dd>Save a backup file wherever you like, restore from it later, or share a page or a whole notebook as a PDF.</dd></div>
   <div><dt>Nothing sent anywhere</dt><dd>The app doesn’t send your pages to us or to anyone else, and it has no ads or tracking.</dd></div>
+  <div><dt>A lock if you want one</dt><dd>Lock a notebook or journal with Face ID, Touch ID or your passcode. It stays hidden in the app until you unlock it.</dd></div>
   <div><dt>Saved one stroke at a time</dt><dd>Each line is stored as you finish it, so there is no save button.</dd></div>
  </dl>
 </div></section>
@@ -88,7 +97,7 @@
 <script>
 {
 const $=i=>document.getElementById(i),duo=$('duo'),fold=$('fold'),pos=[...$('pos').children];
-const words=['The cover. Tap it to write on your page without opening the phone.','Your page on one side, your pens on the other.','Two facing pages, with the fold as the spine.'];
+const words=['Your page on the outside screen, so you can write without opening the phone.','Your page on one side, your pens on the other.','Two facing pages, with the fold as the spine.'];
 const HALF=68;let near=2,run=0;
 const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
 function draw(v){
@@ -119,7 +128,7 @@ pos.forEach(b=>b.addEventListener('click',()=>go(+b.dataset.v,900)));
 draw(100);
 if(!still&&!location.hash){fold.value=0;draw(0);setTimeout(()=>{if(+fold.value===0)go(100,2200)},900)}
 
-const alts={month:'A September month spread across both pages, with month tabs down the right edge',week:'A week spread across both pages, with to-do boxes beside each day',open:'A day page with handwriting on the left and a grid page on the right'};
+const alts={month:'A February month page with handwritten plans, and the list of page kinds open beside it',week:'A handwritten week across both pages, with to-do boxes beside each day',open:'A handwritten packing list on lined paper and a garden plan on dotted paper'};
 const seg=[...$('seg').children];
 seg.forEach(b=>b.addEventListener('click',()=>{seg.forEach(x=>x.setAttribute('aria-pressed',x===b));$('big').src=b.dataset.p+'.webp';$('big').alt=alts[b.dataset.p]}));
 
